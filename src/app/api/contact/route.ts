@@ -19,8 +19,8 @@ export async function POST(request: Request) {
         Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "ADDVO Website <onboarding@resend.dev>",
-        to: "bnlcollectivellc@gmail.com",
+        from: "ADDVO Website <info@addvo.se>",
+        to: "info@addvo.se",
         subject: `ADDVO Site Inquiry from ${name}`,
         html: `
           <h2>${service}</h2>
