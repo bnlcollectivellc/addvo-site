@@ -26,7 +26,7 @@ const teamMembers = [
     name: "Chanaka Mannapperuma",
     title: "Chief Technology Officer (CTO)",
     photo: "/images/team/chanaka.png",
-    bio: "Bio coming soon.",
+    bio: "The architect behind the scenes, turning big ideas into systems that actually run. Chanaka is happiest deep in code, chasing that clean, elegant solution most people never see. If there's a smarter way to build it, he's already three commits in, and it's probably running faster than you'd expect.",
     zoom: "115",
   },
   {
@@ -42,7 +42,7 @@ const teamMembers = [
     name: "Alexander Vo",
     title: "Country Sales Director",
     photo: "/images/team/alexander.jpeg",
-    bio: "Bio coming soon.",
+    bio: "Leads the country sales charge with the same discipline he brings to the gym: show up, put in the reps, get results. Alexander is all about the grind and the good time that follows, whether that's a heavy lift or a night out with the team. He knows the best deals, like the best sessions, come down to consistency and good energy.",
     zoom: false,
   },
   {
@@ -50,7 +50,7 @@ const teamMembers = [
     name: "Ofelia Åkerberg",
     title: "Regional Sales Director",
     photo: "/images/team/ofelia.jpeg",
-    bio: "Bio coming soon.",
+    bio: "She runs the region like a setlist, every deal building to the big finish. When she's off the clock, Ofelia's making music, whether that's singing at full volume or getting lost in a new favorite song. She brings the same energy to sales that she brings to a chorus: perfect timing, real feeling, and a knack for hitting the note everyone remembers.",
     zoom: false,
   },
 ];
